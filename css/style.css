@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: aliceblue;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    margin: 3rem 9rem;
+    background-color: aliceblue;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: aliceblue;
+}
+
+.logo {
+    width: 100px;
+    height: 30px;
+    background-color: black;
+    
+}
+
+.logo img {
+    width: 100%;
+    height: auto;
+}
+
+.nav {
+    display: flex;
+    gap: 5rem;
+    padding: 1rem;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+}
+
+.nav a {
+    text-decoration: none;
+    font-size: 0.8rem;
+    color: rgb(87, 80, 80);
+}
+
+.nav a:hover {
+    color: #8f8ddb;
+}
+
+.login-btn {
+    display: flex;
+    gap: 3rem;
+}
+
+.login-btn {
+    text-decoration: none;
+    font-size: 1rem;
+    font-family:'Courier New', Courier, monospace;
+    font-weight: bold;
+    color: white;
+    background-color: #8f8ddb;
+    padding: 0.8rem 2rem;
+    border-radius: 2rem;
+}
+
+.login-btn:hover {
+    background-color: #625fb0;
+    color: rgb(216, 216, 216);
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+}
+
+.hero-content {
+    gap: 5rem;
+    margin-top: 1rem;
+    padding: 2rem 0;
+    width: 52%;
+    display: inline;
+}
+
+.hero-content h1 {
+    font-size: 3.2rem;
+    font-weight: bold;
+    color: black;
+    margin-bottom: 2rem;
+}
+
+.hero-content p {
+    font-size: 1rem;
+    color: black;
+    margin: 3rem 0;
+    text-align: justify;
+}
+
+.cta-btn {
+    text-decoration: none;
+    font-size: 1rem;
+    font-family:'Courier New', Courier, monospace;
+    font-weight: bold;
+    color: white;
+    background-color: #8f8ddb;
+    padding: 0.8rem 2rem;
+    border-radius: 2rem;
+    margin-right: 1rem;
+}
+
+.fitur-btn {
+    text-decoration: none;
+    font-size: 1rem;
+    font-family:'Courier New', Courier, monospace;
+    font-weight: bold;
+    color: #8f8ddb;
+    background-color: white;
+    padding: 0.8rem 2rem;
+    border-radius: 2rem;
+    margin-right: 1rem;
+    border: #8f8ddb solid 1px;
+}
+
+.cta-btn:hover {
+    background-color: #625fb0;
+    color: rgb(216, 216, 216);
+}
+
+.fitur-btn:hover {
+    background-color: #8f8ddb;
+    color: white;
+}
+
+.statistik {
+    display: flex;
+    gap: 3rem;
+    margin-top: 7rem;
+}
+
+.detail-statistik h3 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: black;
+    margin-bottom: 0.5rem;
+}
+
+.detail-statistik p {
+    margin: 0;
+    font-size: 1rem;
+    color: black;
+    text-align: justify;
+}
